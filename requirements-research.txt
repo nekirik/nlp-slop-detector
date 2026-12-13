@@ -1,0 +1,9 @@
+# сбор данных, генерация, судья
+-r requirements.txt
+vllm==0.9.2
+readability-lxml==0.9
+lxml_html_clean==0.4.6
+html2text==2025.4.15
+warcio==1.8.2
+langdetect==1.0.9
+requests==2.34.2

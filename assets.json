@@ -1,0 +1,162 @@
+{
+  "release": "submission-2026-12-13",
+  "repository": "nekirik/nlp-slop-detector",
+  "assets": [
+    {
+      "name": "models.zip",
+      "bytes": 1951650771,
+      "sha256": "ef83111e62c4abc658074d93f1f52921431781793ffcd9f5203a5da8d78a6e91",
+      "members": [
+        {
+          "path": "models/ensemble.json",
+          "bytes": 773,
+          "sha256": "03b36b8cf28a17fd4605ba7fffd6e72877013298a7d5c4337ab0383e81458f45"
+        },
+        {
+          "path": "models/feat.txt",
+          "bytes": 4524233,
+          "sha256": "3c2e97cf22aa5fd0da62d85d8546fda7475a5f3fced885fee5da7f22726c0d61"
+        },
+        {
+          "path": "models/tfidf.pkl",
+          "bytes": 12910227,
+          "sha256": "c5739840bc5b41a2c5f9e845d80e78bb0bf866f20dae723367330cc207ba9b0b"
+        },
+        {
+          "path": "models/xlmr/config.json",
+          "bytes": 812,
+          "sha256": "145fa417b23f298d96ef7f3bcfa0302798f90b64ad0660c7283ce67ed01c39f4"
+        },
+        {
+          "path": "models/xlmr/model.safetensors",
+          "bytes": 2239614572,
+          "sha256": "677ce3bdfab2a36db9ce44b5ced05cc67a5f53f557eeff713f2c8bfdf7fa355f"
+        },
+        {
+          "path": "models/xlmr/special_tokens_map.json",
+          "bytes": 280,
+          "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+        },
+        {
+          "path": "models/xlmr/tokenizer.json",
+          "bytes": 17082987,
+          "sha256": "883b037111086fd4dfebbbc9b7cee11e1517b5e0c0514879478661440f137085"
+        },
+        {
+          "path": "models/xlmr/tokenizer_config.json",
+          "bytes": 1148,
+          "sha256": "d94a041db82a84e8d337a6f662349d9820619bf0f3d77a67f88da844dd6e91c4"
+        }
+      ]
+    },
+    {
+      "name": "dataset.zip",
+      "bytes": 366113783,
+      "sha256": "b725b76532a5f6beefae3de0a78c8abfcd70fe9e0ef2dc67a5dc3e839f03c784",
+      "members": [
+        {
+          "path": "data/corpus.parquet",
+          "bytes": 35139162,
+          "sha256": "f4dbf9a0f426aa5b6a3cf5ab10d136b548691b1f61e9b1f8ac2c36a155051ec2"
+        },
+        {
+          "path": "data/corpus_unbalanced.parquet",
+          "bytes": 36528951,
+          "sha256": "480f3c68a056b02c9c1df3432edbaabe7608b0855d8506814ff0f5c60f97449a"
+        },
+        {
+          "path": "data/jobs.parquet",
+          "bytes": 23486611,
+          "sha256": "10dc434629247f21c2b06c511482f04f99aee8bc974839c1869326226bb1f5e3"
+        },
+        {
+          "path": "data/jobs_extra_human.parquet",
+          "bytes": 10857983,
+          "sha256": "a3a3a509d2e14d2f9ca60812886fee385771cccada32228e31d7be1bde9dbc1d"
+        },
+        {
+          "path": "data/public.parquet",
+          "bytes": 8848672,
+          "sha256": "00ac2e5e4f4941e6c81376557e1fad03df5c867fe8c4114728b833f97f911007"
+        },
+        {
+          "path": "data/public_folds.parquet",
+          "bytes": 139475,
+          "sha256": "9fc9592116d471f3382ee0e2becdcb34ad8ebe9e0574a0038544bf12944bde68"
+        },
+        {
+          "path": "data/robust_jobs.parquet",
+          "bytes": 4428963,
+          "sha256": "bb83c14a0f05c5505f1fd9cec9ff722c03ff8e4425076e96223a784fccb66fa3"
+        },
+        {
+          "path": "data/sample_input.jsonl",
+          "bytes": 131038,
+          "sha256": "8d1d1cddf06efc9ffc474e92b90440255ef9bfe2a95a3184ce1fd99cba20e1b7"
+        },
+        {
+          "path": "data/sets/public.parquet",
+          "bytes": 8848672,
+          "sha256": "00ac2e5e4f4941e6c81376557e1fad03df5c867fe8c4114728b833f97f911007"
+        },
+        {
+          "path": "data/sets/r_edited.parquet",
+          "bytes": 4048467,
+          "sha256": "3bbe0d76f541e145d47ba36c5b682cc6a98a1506840af6131e4d057ff387fc6b"
+        },
+        {
+          "path": "data/sets/r_nonweb.parquet",
+          "bytes": 2832493,
+          "sha256": "cf9cf3984171ffbc80e17b127d60208512bfd6f46c808256bfc34edbbb925e6f"
+        },
+        {
+          "path": "data/sets/r_paraphrase.parquet",
+          "bytes": 4309067,
+          "sha256": "c0ad9627d056b2f7002c3c04b3abe76dea113a782a67d8869e6c2d857cf81d79"
+        },
+        {
+          "path": "data/sets/r_short.parquet",
+          "bytes": 1841337,
+          "sha256": "789405e3780a5b4b379c8dba1062a3525b4e8d54f1686638cd10cc4d539ea92f"
+        },
+        {
+          "path": "data/sets/share_sample.parquet",
+          "bytes": 188157444,
+          "sha256": "d1b0fa52113978a785e0f5f2916e9546293c30e59cc47442051a91cbbaec99c3"
+        },
+        {
+          "path": "data/sets/share_topics.parquet",
+          "bytes": 1356561,
+          "sha256": "5057b716cb27e90b86dea0801b14cdf3ca919f1bc519a9c35330ec4c40e6c230"
+        },
+        {
+          "path": "data/sets/test.parquet",
+          "bytes": 3403184,
+          "sha256": "fda018a2006593920f95e5b41b2352199e37e4ff6980139f287aa571c7a5ea50"
+        },
+        {
+          "path": "data/sets/train.parquet",
+          "bytes": 28103202,
+          "sha256": "22cc3aa13e08883d45156177f606c85a991ec1c4ba85a6398c6031cc1ab1b477"
+        },
+        {
+          "path": "data/sets/val.parquet",
+          "bytes": 3650225,
+          "sha256": "43a8f2841f3598400fce2c7b21d6cdd4015fa013a156573cb98e03c7cdbee68e"
+        }
+      ]
+    }
+  ],
+  "qwen": [
+    {
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "directory": "qwen-base"
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "directory": "qwen-instruct"
+    }
+  ]
+}

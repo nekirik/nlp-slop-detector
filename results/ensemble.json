@@ -1,0 +1,37 @@
+{
+ "components": [
+  {
+   "name": "xlmr",
+   "kind": "classifier",
+   "path": "models/xlmr",
+   "max_len": 512,
+   "bs": 32,
+   "weight": 1.918494316205434,
+   "mean": -2.3929752430543685,
+   "std": 6.343815994595537
+  },
+  {
+   "name": "tfidf",
+   "kind": "tfidf",
+   "path": "models/tfidf.pkl",
+   "weight": 1.2170184403154798,
+   "mean": -1.3416162082628937,
+   "std": 2.1184258336954684
+  },
+  {
+   "name": "feat",
+   "kind": "features",
+   "path": "models/feat.txt",
+   "observer": "Qwen/Qwen2.5-1.5B",
+   "performer": "Qwen/Qwen2.5-1.5B-Instruct",
+   "prefix": "q15",
+   "max_tokens": 1024,
+   "bs": 16,
+   "weight": 1.688561139438776,
+   "mean": -3.0122737204600494,
+   "std": 2.693480935227594
+  }
+ ],
+ "bias": -3.177010143150694,
+ "threshold": 0.6029506508522483
+}

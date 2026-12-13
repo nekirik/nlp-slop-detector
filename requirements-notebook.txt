@@ -1,0 +1,5 @@
+numpy>=2,<3
+pandas>=2.3,<4
+pyarrow>=20
+matplotlib>=3.10
+scikit-learn>=1.7

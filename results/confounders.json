@@ -1,0 +1,38 @@
+{
+ "data/corpus_unbalanced.parquet": {
+  "log_len": 0.55,
+  "md_head": 0.527,
+  "md_bullet": 0.59,
+  "md_bold": 0.529,
+  "md_table": 0.546,
+  "emdash": 0.529,
+  "n_lines": 0.569,
+  "empty_lines": 0.615,
+  "lang_ru": 0.503,
+  "length+format LR (5-fold)": 0.713
+ },
+ "data/corpus.parquet": {
+  "log_len": 0.502,
+  "md_head": 0.522,
+  "md_bullet": 0.598,
+  "md_bold": 0.537,
+  "md_table": 0.538,
+  "emdash": 0.543,
+  "n_lines": 0.58,
+  "empty_lines": 0.612,
+  "lang_ru": 0.503,
+  "length+format LR (5-fold)": 0.698
+ },
+ "data/public.parquet": {
+  "log_len": 0.731,
+  "md_head": 0.581,
+  "md_bullet": 0.554,
+  "md_bold": 0.503,
+  "md_table": 0.571,
+  "emdash": 0.594,
+  "n_lines": 0.742,
+  "empty_lines": 0.655,
+  "lang_ru": 0.615,
+  "length+format LR (5-fold)": 0.807
+ }
+}
